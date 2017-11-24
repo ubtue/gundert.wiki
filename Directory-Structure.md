@@ -10,4 +10,5 @@ public|img|Images
 public|js|JavaScript files
 public|vendor|symlinks to \vendor subdirectories, if libraries are needed to be public. Also contains some non-composer libraries, like the generic uni tuebingen styles.
 tpl||Page templates
+tpl|parts|Page template parts. Can be used as whole page (by symlinking) or referenced as variable.
 vendor||external libraries. this directory is created & maintained by composer.
