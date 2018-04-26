@@ -1,5 +1,6 @@
 Dir|Subdir|Purpose
 ---|---|---
+git-config|hooks|replacement for .git/hooks, e.g. to automatically clean displaytext+page cache on git pull
 lang||localized display texts (ini files)
 lib||PHP classes
 public||Everything that needs to be directly accessible from the web
