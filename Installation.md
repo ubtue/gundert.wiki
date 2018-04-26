@@ -9,5 +9,6 @@
 * Configure your web server
   * use `public` as root directory
   * (if your web server does not run as root, check write permissions on `public\cache`)
+* [Configure git hooks](https://github.com/ubtue/gundert/tree/master/git-config/hooks)
 
 done!
